@@ -3,7 +3,7 @@
     --accent-dark: #1D4ED8;
     --accent-light: #EFF4FF;
     --gray-50: #F8FAFC;
-    --gray-100: #F1F5F9;
+    --gray-100: #E7ECF2;
     --gray-200: #E2E8F0;
     --gray-600: #475569;
     --gray-900: #0F172A;
@@ -23,7 +23,7 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: var(--white);
+    background: #E7ECF2;
     color: var(--gray-900);
     line-height: 1.5;
 }
@@ -471,7 +471,6 @@ a {
 
 /* Brands with fades */
 .brands-section {
-    background: var(--gray-50);
 }
 
 .brands-wrapper {
@@ -517,12 +516,12 @@ a {
 
 .slider-fade.left {
     left: 0;
-    background: linear-gradient(to right, var(--gray-50), transparent);
+    background: linear-gradient(to right, #E7ECF2, transparent);
 }
 
 .slider-fade.right {
     right: 0;
-    background: linear-gradient(to left, var(--gray-50), transparent);
+    background: linear-gradient(to left, #E7ECF2, transparent);
 }
 
 /* Faults */
@@ -1404,6 +1403,12 @@ a {
     display: none;
 }
 
+.stars {
+    width: 130px;
+    margin-left: 20px;
+    border: 1px solid var(--gray-50);
+}
+
 @media (max-width: 1000px) {
     .hero {
         height: 100%;
@@ -1422,7 +1427,7 @@ a {
 
     .hero-mob {
         display: block;
-        width: 80%;
+        width: 100%;
         margin: 0 auto;
         margin-top: 48px;
     }
@@ -1437,5 +1442,14 @@ a {
 
     .mobile-contacts svg {
         color: var(--accent);
+    }
+
+    .stars {
+        width: 23vw;
+        margin-left: 0px;
+    }
+
+    .header-inner {
+        gap: 0;
     }
 }
